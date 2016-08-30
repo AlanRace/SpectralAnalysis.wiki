@@ -11,14 +11,19 @@
 
 1. [Open Data](#openData)
 2. Convert data to SpectralAnalysis format
-3. View
+3. View memory usage interface
 4. Progress bar
 5. Log of activities that have been and are currently being performed
 
 <a name="openData"/>
 ## Opening Data
+When selecting the 'Open' menu, the list of currently implemented [parsers](parsers) will be shown, select the appropriate parser for the type of data to be opened.
 
+![Select file type to open](https://i.imgur.com/uIHUqOG.png)
 
+After selecting the file to open, the 'Select Data Representation' interface will be shown. This enables loading all data in memory (most memory intensive, fastest processing), loading only a subset of the data (limited spectral range and/or a selected region of interest) into memory or leaving the data on the disk (very little memory consumed, slower processing).
+
+![Select Data Representation interface](https://i.imgur.com/VZgBeXm.png)
 
 <a name="dataVisualisation"/>
 ## Data Visualisation
