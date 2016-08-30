@@ -6,6 +6,8 @@
 
 ### Compatible MATLAB Versions
 
+If you use a currently untested version of MATLAB, please let me know any successes or issues you encounter ([submit issues](https://github.com/AlanRace/SpectralAnalysis/issues)).
+
 | MATLAB Version | Compatibility        | Notes  |
 | -------------- |-------------| -----|
 | R2016a | Untested   |  |
