@@ -1,5 +1,3 @@
-# Basic Use
-
 #### Table of Contents  
 * [SpectralAnalysis](#spectralAnalysis)
 * [Opening Data](#openData)  
@@ -17,13 +15,17 @@
 
 <a name="openData"/>
 ## Opening Data
-When selecting the 'Open' menu, the list of currently implemented [parsers](parsers) will be shown, select the appropriate parser for the type of data to be opened.
+When selecting the 'Open' menu, the list of currently implemented [parsers](Parser) will be shown, select the appropriate parser for the type of data to be opened.
 
 ![Select file type to open](https://i.imgur.com/uIHUqOG.png)
 
 After selecting the file to open, the 'Select Data Representation' interface will be shown. This enables loading all data in memory (most memory intensive, fastest processing), loading only a subset of the data (limited spectral range and/or a selected region of interest) into memory or leaving the data on the disk (very little memory consumed, slower processing).
 
 ![Select Data Representation interface](https://i.imgur.com/VZgBeXm.png)
+
+1. Select the [data representation](DataRepresentation) to use to load the data (this interface is specific to Data In Memory)
+2. Optional spectral channel range to impose when loading data
+3. 
 
 <a name="dataVisualisation"/>
 ## Data Visualisation
