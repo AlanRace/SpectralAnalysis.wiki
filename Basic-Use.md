@@ -5,7 +5,7 @@
 [Opening Data](#openData)  
 [Data Visualisation](#dataVisualisation)  
 
-<a name="spectralAnalysis" />
+<a name="spectralAnalysis"/>
 ## SpectralAnalysis
 ![SpectralAnalysis Interface](https://i.imgur.com/a5lLeVM.png)
 
