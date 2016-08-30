@@ -1,0 +1,1 @@
+A parser is something that understands a specific file format and enables the translation and loading of data.
