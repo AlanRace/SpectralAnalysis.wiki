@@ -23,9 +23,11 @@ After selecting the file to open, the 'Select Data Representation' interface wil
 
 ![Select Data Representation interface](https://i.imgur.com/VZgBeXm.png)
 
-1. Select the [data representation](DataRepresentation) to use to load the data (this interface is specific to Data In Memory)
-2. Optional spectral channel range to impose when loading data
-3. 
+1. Select the [data representation](DataRepresentation) to use to load the data (this interface is specific to Data In Memory).
+2. Optional spectral channel range to impose when loading data.
+3. Optionally select a region of interest to load. Default is the entire dataset.
+4. Optionally select a method for [ensuring a consistent spectral axis](Ensure Consistent Spectral Axis).
+5. Load data with selected options.
 
 <a name="dataVisualisation"/>
 ## Data Visualisation
