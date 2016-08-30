@@ -9,7 +9,7 @@
 ## SpectralAnalysis
 ![SpectralAnalysis Interface](https://i.imgur.com/a5lLeVM.png)
 
-1. [Open Data](openData)
+1. [Open Data](#openData)
 
 <a name="openData"/>
 ## Opening Data
