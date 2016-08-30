@@ -1,9 +1,9 @@
 # Basic Use
 
-##### Table of Contents  
-[SpectralAnalysis](#spectralAnalysis)
-[Opening Data](#openData)  
-[Data Visualisation](#dataVisualisation)  
+#### Table of Contents  
+* [SpectralAnalysis](#spectralAnalysis)
+* [Opening Data](#openData)  
+* [Data Visualisation](#dataVisualisation)  
 
 <a name="spectralAnalysis"/>
 ## SpectralAnalysis
