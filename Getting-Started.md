@@ -26,3 +26,8 @@ If you use a currently untested version of MATLAB, please let me know any succes
 | R2009b | Untested |     |
 | R2009a | Untested |     |
 
+### Increase Java Heap Space
+Prior to running SpectralAnalysis, it is advisable to increase the 'Java Heap Size' available to MATLAB. 
+
+* [MATLAB 2010a or later](http://uk.mathworks.com/help/matlab/matlab_external/java-heap-memory-preferences.html)
+* [MATLAB 2009b or earlier](https://uk.mathworks.com/matlabcentral/answers/92813-how-do-i-increase-the-heap-space-for-the-java-vm-in-matlab-6-0-r12-and-later-versions)
