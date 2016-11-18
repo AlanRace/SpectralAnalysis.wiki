@@ -41,3 +41,7 @@ Prior to running SpectralAnalysis, it is advisable to increase the 'Java Heap Si
 
 
 ### Installation
+
+1. Download the source code of the [latest release](https://github.com/AlanRace/SpectralAnalysis/releases)
+2. Open MATLAB and navigate to the folder containing the source code 
+3. Run the command `runSpectralAnalysis`
