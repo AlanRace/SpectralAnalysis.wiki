@@ -31,3 +31,9 @@ After selecting the file to open, the 'Select Data Representation' interface wil
 
 <a name="dataVisualisation"/>
 ## Data Visualisation
+
+![Data Visualisation Interface](https://i.imgur.com/209NDrs.png)
+
+1. Generate a [spectral representation](SpectralRepresentation)
+2. Perform [data reduction](DataReduction)
+3. Perform [clustering](Clustering)
