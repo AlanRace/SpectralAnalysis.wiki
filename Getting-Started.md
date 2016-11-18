@@ -2,6 +2,12 @@
 
 ## Standalone Version
 
+Currently requires 64-bit Windows. If you are running 32-bit Windows and want a standalone version please contact me (alan.race@npl.co.uk).
+
+1. Download and extract the zip file of the [latest release](https://github.com/AlanRace/SpectralAnalysis/releases)
+2. Download and install the [R2016b (9.1) MATLAB Runtime](https://uk.mathworks.com/products/compiler/mcr/)
+3. Run SpectralAnalysis.exe 
+
 ## Source code Version
 
 ### Compatible MATLAB Versions
@@ -10,7 +16,8 @@ If you use a currently untested version of MATLAB, please let me know any succes
 
 | MATLAB Version | Compatibility        | Notes  |
 | -------------- |-------------| -----|
-| R2016a | Untested   |  |
+| R2016b | Compatible |  |
+| R2016a | Compatible |  |
 | R2015b | Compatible |    |
 | R2015a | Compatible |     |
 | R2014b | Compatible |     |
