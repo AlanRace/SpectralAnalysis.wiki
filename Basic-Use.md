@@ -37,3 +37,5 @@ After selecting the file to open, the 'Select Data Representation' interface wil
 1. Generate a [spectral representation](SpectralRepresentation)
 2. Perform [data reduction](DataReduction)
 3. Perform [clustering](Clustering)
+4. [Image List](ImageList)
+5. Selected image display
