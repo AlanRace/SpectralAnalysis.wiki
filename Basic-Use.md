@@ -39,3 +39,7 @@ After selecting the file to open, the 'Select Data Representation' interface wil
 3. Perform [clustering](Clustering)
 4. [Image List](ImageList)
 5. Selected image display
+
+## Image Generation
+
+![Image Generation](https://i.imgur.com/J7ZxGd4.gif)
