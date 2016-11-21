@@ -42,7 +42,7 @@ After selecting the file to open, the 'Select Data Representation' interface wil
 
 ## Spectral Zooming
 
-![Spectral Zooming](https://i.imgur.com/xGenxPZ)
+![Spectral Zooming](https://i.imgur.com/xGenxPZ.gif)
 
 ## Image Generation
 
