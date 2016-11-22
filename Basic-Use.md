@@ -41,6 +41,8 @@ After selecting the file to open, the 'Select Data Representation' interface wil
 5. Selected image display
 
 ## Spectral Zooming
+* Zooming into a spectrum is performed by click-and-drag below the spectrum axis (see below)
+* Zooming out is performed by double clicking below the spectrum axis
 
 ![Spectral Zooming](https://i.imgur.com/xGenxPZ.gif)
 
