@@ -10,6 +10,26 @@ Currently requires 64-bit Windows. If you are running 32-bit Windows and want a 
 
 ## Source code Version
 
+### Increase Java Heap Space
+Prior to running SpectralAnalysis, it is advisable to increase the 'Java Heap Size' allocated to MATLAB to the maximum available. This enables larger imzML files to be opened successfully.
+
+* [MATLAB 2010a or later](http://uk.mathworks.com/help/matlab/matlab_external/java-heap-memory-preferences.html)
+* [MATLAB 2009b or earlier](https://uk.mathworks.com/matlabcentral/answers/92813-how-do-i-increase-the-heap-space-for-the-java-vm-in-matlab-6-0-r12-and-later-versions)
+
+
+### Installation
+
+     git clone https://github.com/AlanRace/SpectralAnalysis
+     cd SpectralAnalysis
+     git submodule update --init
+
+#### Or
+
+1. Download the source code of the [latest release](https://github.com/AlanRace/SpectralAnalysis/releases)
+2. Download the latest version of [MOOGL](https://github.com/AlanRace/MOOGL/tree/develop) and place in the `SpectralAnalysis\src\gui\MOOGL` folder
+2. Open MATLAB and navigate to the folder containing the source code 
+3. Run the command `runSpectralAnalysis`
+
 ### Compatible MATLAB Versions
 
 If you use a currently untested version of MATLAB, please let me know any successes (alan.race@npl.co.uk) or issues you encounter ([submit issues](https://github.com/AlanRace/SpectralAnalysis/issues)).
@@ -33,22 +53,3 @@ If you use a currently untested version of MATLAB, please let me know any succes
 | R2009b | Untested |     |
 | R2009a | Untested |     |
 
-### Increase Java Heap Space
-Prior to running SpectralAnalysis, it is advisable to increase the 'Java Heap Size' allocated to MATLAB to the maximum available. This enables larger imzML files to be opened successfully.
-
-* [MATLAB 2010a or later](http://uk.mathworks.com/help/matlab/matlab_external/java-heap-memory-preferences.html)
-* [MATLAB 2009b or earlier](https://uk.mathworks.com/matlabcentral/answers/92813-how-do-i-increase-the-heap-space-for-the-java-vm-in-matlab-6-0-r12-and-later-versions)
-
-
-### Installation
-
-     git clone https://github.com/AlanRace/SpectralAnalysis
-     cd SpectralAnalysis
-     git submodule update --init
-
-#### Or
-
-1. Download the source code of the [latest release](https://github.com/AlanRace/SpectralAnalysis/releases)
-2. Download the latest version of [MOOGL](https://github.com/AlanRace/MOOGL/tree/develop) and place in the `SpectralAnalysis\src\gui\MOOGL` folder
-2. Open MATLAB and navigate to the folder containing the source code 
-3. Run the command `runSpectralAnalysis`
