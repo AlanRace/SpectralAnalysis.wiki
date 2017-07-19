@@ -6,7 +6,8 @@ Currently requires 64-bit Windows. If you are running 32-bit Windows and want a 
 
 1. Download and extract the zip file of the [latest release](https://github.com/AlanRace/SpectralAnalysis/releases)
 2. Download and install the [R2016b (9.1) MATLAB Runtime](https://uk.mathworks.com/products/compiler/mcr/)
-3. Run SpectralAnalysis.exe 
+3. Download and install the [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+4. Run SpectralAnalysis.exe 
 
 ## Source code Version
 
