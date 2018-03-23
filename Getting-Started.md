@@ -2,7 +2,7 @@
 
 ## Standalone Version
 
-Currently requires 64-bit Windows. If you are running 32-bit Windows and want a standalone version please contact me (alan.race@npl.co.uk).
+Currently requires 64-bit Windows. If you are running 32-bit Windows and want a standalone version please contact me (alan.race@uni-bayreuth.de).
 
 1. Download and extract the zip file of the [latest release](https://github.com/AlanRace/SpectralAnalysis/releases)
 2. Download and install the [R2016b (9.1) MATLAB Runtime](https://uk.mathworks.com/products/compiler/mcr/)
