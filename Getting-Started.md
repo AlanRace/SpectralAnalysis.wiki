@@ -33,7 +33,7 @@ Prior to running SpectralAnalysis, it is advisable to increase the 'Java Heap Si
 
 ### Compatible MATLAB Versions
 
-If you use a currently untested version of MATLAB, please let me know any successes (alan.race@npl.co.uk) or issues you encounter ([submit issues](https://github.com/AlanRace/SpectralAnalysis/issues)).
+If you use a currently untested version of MATLAB, please let me know any successes (alan.race@uni-bayreuth.de) or issues you encounter ([submit issues](https://github.com/AlanRace/SpectralAnalysis/issues)).
 
 | MATLAB Version | Compatibility        | Notes  |
 | -------------- |-------------| -----|
