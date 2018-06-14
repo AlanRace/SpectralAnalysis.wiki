@@ -4,7 +4,9 @@
 * [Data Visualisation](#dataVisualisation)  
 
 <a name="spectralAnalysis"/>
+
 ## SpectralAnalysis
+
 ![SpectralAnalysis Interface](https://i.imgur.com/a5lLeVM.png)
 
 1. [Open Data](#openData)
@@ -14,6 +16,7 @@
 5. Log of activities that have been and are currently being performed
 
 <a name="openData"/>
+
 ## Opening Data
 When selecting the 'Open' menu, the list of currently implemented [parsers](Parser) will be shown, select the appropriate parser for the type of data to be opened.
 
